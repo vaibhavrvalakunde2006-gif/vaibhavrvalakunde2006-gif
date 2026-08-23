@@ -3,25 +3,27 @@
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
   <img alt="vaibhavrvalakunde2006-gif's GitHub profile" src="dark_mode.svg" />
 </picture>
-Hey, I'm Vaibhav 👋
+I'm Vaibhav R Valakunde, an Information Science & Engineering student at Don Bosco Institute of Technology (DBIT), Bengaluru.
 
-I'm an Information Science & Engineering student who enjoys building things, experimenting with new tech, and learning by doing.
+I'm currently learning and building with Python, SQL, Flask, MySQL, Streamlit, and other technologies through academic, personal, and hackathon projects.
 
-* 💻 Interested in **AI, Web Development & Software**
-* 🐍 Building projects with **Python**
-* 🤖 Exploring **AI & automation**
-* 🚀 Always working on something new
-* 🎓 Engineering student at **DBIT**
+I enjoy turning what I learn into practical projects — from web applications and database-driven systems to data analysis tools and applications involving AI.
 
-I like turning random ideas into actual projects and improving things as I go.
+Some of the projects I've worked on include an AI-powered scam and phishing detection platform, an AI Resume Analyzer using Flask and MySQL, and a movie recommendation system using Python, Streamlit, and the TMDB API.
 
-Tech I Work With
+I'm also gaining my first industry experience through an internship at Workora and have completed software engineering and data analytics virtual experience programs through Forage.
 
-Python • C • C++ • Java • Flask • MySQL • HTML • CSS • JavaScript • Streamlit • Git & GitHub
+I'm still learning, experimenting, and improving my skills one project at a time.
 
-Currently
+Currently exploring:
+• Python & SQL
+• Backend development
+• Databases & DBMS
+• Data analytics
+• AI-based applications
+• Software development
 
-Learning → Building → Breaking things → Fixing them → Repeat 😄
+I believe the best way to learn is to build, make mistakes, understand them, and build again.
 
 
 <!--
