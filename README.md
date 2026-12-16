@@ -1,48 +1,69 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="vaibhavrvalakunde2006-gif's GitHub profile" src="dark_mode.svg" />
+  <img alt="Vaibhav R Valakunde's GitHub profile" src="dark_mode.svg" />
 </picture>
-# Hey, I'm Vaibhav 👋
 
-I'm an **Information Science & Engineering student at Don Bosco Institute of Technology (DBIT), Bengaluru** who enjoys learning by actually building things.
+# Hi, I'm Vaibhav 👋
 
-💻 **What I'm working with**
+**Information Science & Engineering student at Don Bosco Institute of Technology (DBIT), Bengaluru | Aspiring Software Engineer**
 
-* 🐍 Python
-* 🗄️ SQL & MySQL
-* 🌐 Flask & REST APIs
-* 📊 Data Analysis
-* 🎨 Streamlit
-* 🔧 Git & GitHub
+I enjoy building practical software, understanding how systems work, and contributing to projects beyond the classroom. My primary focus is **software development**, especially backend engineering, APIs, and problem-solving with data structures and algorithms.
 
-🚀 **Things I've built**
-I've worked on projects ranging from an **AI-powered scam & phishing detection platform** to an **AI Resume Analyzer**, along with a **Movie Recommendation System** and other hackathon projects.
+## 🧑‍💻 About Me
 
-🧠 **Currently learning**
-I'm improving my understanding of software development, backend development, databases, data analytics, and AI-based applications — one project at a time.
+- 🎓 Pursuing B.E. in Information Science & Engineering (expected 2028).
+- 💻 Interested in software engineering, backend development, and building reliable applications.
+- 🌱 Currently strengthening my skills in DSA, system fundamentals, databases, and full-stack development.
+- 🤝 Exploring open-source contributions and collaborating with developer communities.
+- 🎯 Working towards software engineering internships and meaningful real-world experience.
 
-🏗️ I don't consider myself an expert. I'm still learning, experimenting, breaking things, fixing them, and figuring out how everything works.
+## 🛠️ Tech Stack
 
-📈 **My goal**
-To become a better developer by building real projects, gaining industry experience, and continuously improving my technical skills.
+**Languages**
+- Python · C++ · Java · JavaScript · TypeScript · SQL
 
-> **Learn → Build → Break → Fix → Repeat.**
+**Backend & APIs**
+- FastAPI · Flask · Node.js · Express.js · REST APIs · WebSockets · JWT
 
-Thanks for stopping by!
+**Frontend**
+- React · Next.js
 
+**Databases**
+- MySQL · PostgreSQL · MongoDB · SQLite
 
-<!--
-**vaibhavrvalakunde2006-gif/vaibhavrvalakunde2006-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tools & Technologies**
+- Git · GitHub · pytest · Render · Streamlit
 
-Here are some ideas to get you started:
+**Core Computer Science**
+- Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+- **SAREGAMA** — A software project focused on music-related experiences.
+- **LawSpeak** — An AI-assisted application focused on legal information and accessibility.
+- **BEYONDPROOF** — A project exploring practical technology solutions.
+
+I also build smaller projects and experiments to learn new tools, work with APIs, and improve my engineering fundamentals.
+
+## 🌍 Open Source
+
+I’m actively learning the open-source development workflow: understanding unfamiliar codebases, investigating issues, writing focused changes, testing them, and responding to review feedback.
+
+## 📚 Currently Focused On
+
+- Improving problem-solving through consistent DSA practice.
+- Writing maintainable backend code and designing useful APIs.
+- Strengthening CS fundamentals and software engineering practices.
+- Making thoughtful, useful contributions to open-source projects.
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Vaibhav R Valakunde](https://www.linkedin.com/in/vaibhav-r-valakunde-596a08398/)
+- **Portfolio:** [portfolio-17i2.onrender.com](https://portfolio-17i2.onrender.com/)
+- **GitHub:** [@vaibhavrvalakunde2006-gif](https://github.com/vaibhavrvalakunde2006-gif)
+
+---
+
+> Learn, build, test, improve, and share.
+
